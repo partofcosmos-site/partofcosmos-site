@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 364 196" width="364" height="196" role="img" aria-label="umbra-stealth — hardware AMOLED panel off via Shizuku">
+  <defs>
+    <style>
+      @keyframes breathe { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+      .led { animation: breathe 3s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) { .led { animation: none; opacity: 0.8; } }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="363" height="195" rx="3" fill="#f7f5ef" stroke="#d2ccbe"/>
+  <text x="22" y="30" fill="#d9480f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.2">03 / ANDROID 14-17 · SHIZUKU</text>
+  <text x="22" y="60" fill="#151513" font-family="'Iowan Old Style', 'Palatino Linotype', 'EB Garamond', Georgia, serif" font-size="26" font-weight="600">umbra-stealth</text>
+  <text x="22" y="83" fill="#525049" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Cuts AMOLED panel power at</text>
+  <text x="22" y="100" fill="#525049" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">hardware level while apps run.</text>
+  <text x="22" y="130" fill="#827e74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">UID 2000 · 0 NIT</text>
+  <text x="22" y="145" fill="#827e74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">NO ROOT REQUIRED</text>
+  <text x="22" y="184" fill="#827e74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">umbra-stealth  ↗</text>
+  <rect x="234" y="26" width="104" height="146" rx="14" fill="#090a0c" stroke="#2b2a27" stroke-width="2"/>
+  <rect x="272" y="34" width="28" height="3.5" rx="1.75" fill="#1f242d"/>
+  <path d="M 286 82 L 286 96" stroke="#d9480f" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 277 88 A 12 12 0 1 0 295 88" fill="none" stroke="#4b5563" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="286" cy="148" r="2.6" fill="#d9480f" class="led"/>
+  <text x="286" y="162" fill="#525a66" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" text-anchor="middle">PANEL OFF</text>
+</svg>

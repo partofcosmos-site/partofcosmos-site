@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 178" width="290" height="178" role="img" aria-label="terrascout-grounded — 100x80mm ESP32-S3 micro-rover">
+  <rect x="0.5" y="0.5" width="289" height="177" rx="3" fill="#0b0e14" stroke="#242e3f"/>
+  <text x="20" y="28" fill="#f97316" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.1">05 / ESP32-S3 · OPENSCAD</text>
+  <text x="20" y="54" fill="#f0ede6" font-family="'Iowan Old Style', 'Palatino Linotype', 'EB Garamond', Georgia, serif" font-size="24" font-weight="600">terrascout</text>
+  <text x="20" y="75" fill="#9ca3af" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Dual-deck micro-rover with</text>
+  <text x="20" y="91" fill="#9ca3af" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">100×80 mm ESP32-S3 PCB.</text>
+  <rect x="20" y="102" width="250" height="44" fill="#111620" stroke="#242e3f" stroke-width="0.75"/>
+  <rect x="86" y="108" width="16" height="6" rx="1" fill="#f0ede6"/>
+  <rect x="134" y="108" width="16" height="6" rx="1" fill="#f0ede6"/>
+  <rect x="86" y="134" width="16" height="6" rx="1" fill="#f0ede6"/>
+  <rect x="134" y="134" width="16" height="6" rx="1" fill="#f0ede6"/>
+  <rect x="92" y="114" width="52" height="20" rx="2" fill="#0b0e14" stroke="#f0ede6" stroke-width="1.2"/>
+  <rect x="108" y="119" width="20" height="10" fill="none" stroke="#6c92b8" stroke-width="0.9"/>
+  <circle cx="118" cy="124" r="2.2" fill="#f97316"/>
+  <text x="174" y="122" fill="#687282" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5">100×80 mm</text>
+  <text x="174" y="134" fill="#687282" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5">CERN-OHL-S</text>
+  <text x="20" y="165" fill="#687282" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">terrascout-grounded  ↗</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 178" width="290" height="178" role="img" aria-label="inkglass — native Kotlin S Pen overlay with 0% idle CPU">
+  <defs>
+    <style>
+      @keyframes draw { 0% { stroke-dashoffset: 260; } 55%, 100% { stroke-dashoffset: 0; } }
+      .stroke-anim { stroke-dasharray: 260; animation: draw 4.8s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) { .stroke-anim { animation: none; stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="289" height="177" rx="3" fill="#f7f5ef" stroke="#d2ccbe"/>
+  <text x="20" y="28" fill="#d9480f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.1">04 / KOTLIN · CANVAS</text>
+  <text x="20" y="54" fill="#151513" font-family="'Iowan Old Style', 'Palatino Linotype', 'EB Garamond', Georgia, serif" font-size="24" font-weight="600">inkglass</text>
+  <text x="20" y="75" fill="#525049" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Native S Pen screen overlay,</text>
+  <text x="20" y="91" fill="#525049" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">0% idle CPU, hardware canvas.</text>
+  <rect x="20" y="102" width="250" height="44" fill="#eeebe2" stroke="#d2ccbe" stroke-width="0.75"/>
+  <line x1="34" y1="134" x2="88" y2="110" stroke="#827e74" stroke-width="0.75" stroke-dasharray="2 2"/>
+  <line x1="254" y1="112" x2="196" y2="136" stroke="#827e74" stroke-width="0.75" stroke-dasharray="2 2"/>
+  <circle cx="88" cy="110" r="2.2" fill="none" stroke="#827e74" stroke-width="1"/>
+  <circle cx="196" cy="136" r="2.2" fill="none" stroke="#827e74" stroke-width="1"/>
+  <path d="M 34 134 C 88 110, 122 142, 162 122 C 194 106, 214 132, 254 112" fill="none" stroke="#d9480f" stroke-width="2.2" stroke-linecap="round" class="stroke-anim"/>
+  <circle cx="34" cy="134" r="2.8" fill="#151513"/>
+  <circle cx="254" cy="112" r="2.8" fill="#d9480f"/>
+  <text x="20" y="165" fill="#827e74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">inkglass  ↗</text>
+  <text x="270" y="165" fill="#827e74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" text-anchor="end">v12.0.0</text>
+</svg>
