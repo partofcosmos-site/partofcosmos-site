@@ -26,5 +26,5 @@
   <text x="22" y="68" class="sans" font-size="19" font-weight="650" letter-spacing="-0.4" fill="#eef2f6">inkglass</text>
   <text x="22" y="93" class="sans" font-size="13" fill="#8b949e">Native Kotlin screen drawing overlay</text>
   <text x="22" y="112" class="sans" font-size="13" fill="#8b949e">with S Pen input and 0% idle CPU.</text>
-  <text x="22" y="135" class="mono" font-size="11" fill="#4b5563">github.com/partofcosmos-site/inkglass</text>
+  <text x="22" y="135" class="mono" font-size="11" fill="#4b5563">partofcosmos-site/inkglass</text>
 </svg>

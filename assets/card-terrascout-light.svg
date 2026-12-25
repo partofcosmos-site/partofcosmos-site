@@ -25,5 +25,5 @@
   <text x="22" y="68" class="sans" font-size="19" font-weight="650" letter-spacing="-0.4" fill="#141413">terrascout-grounded</text>
   <text x="22" y="93" class="sans" font-size="13" fill="#5c5a54">Dual-deck micro-rover with 100x80 mm</text>
   <text x="22" y="112" class="sans" font-size="13" fill="#5c5a54">ESP32-S3 PCB and OpenSCAD chassis.</text>
-  <text x="22" y="135" class="mono" font-size="11" fill="#9c998f">github.com/partofcosmos-site/terrascout-grounded</text>
+  <text x="22" y="135" class="mono" font-size="11" fill="#9c998f">partofcosmos-site/terrascout-grounded</text>
 </svg>

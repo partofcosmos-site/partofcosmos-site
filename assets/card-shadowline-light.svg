@@ -23,5 +23,5 @@
   <text x="22" y="68" class="sans" font-size="19" font-weight="650" letter-spacing="-0.4" fill="#141413">shadowline-v4</text>
   <text x="22" y="93" class="sans" font-size="13" fill="#5c5a54">Compares 5 m/px Lunar South Pole DEMs</text>
   <text x="22" y="112" class="sans" font-size="13" fill="#5c5a54">for illumination and Earth line-of-sight.</text>
-  <text x="22" y="135" class="mono" font-size="11" fill="#9c998f">github.com/partofcosmos-site/shadowline-v4</text>
+  <text x="22" y="135" class="mono" font-size="11" fill="#9c998f">partofcosmos-site/shadowline-v4</text>
 </svg>

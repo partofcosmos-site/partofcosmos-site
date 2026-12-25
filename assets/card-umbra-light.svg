@@ -23,5 +23,5 @@
   <text x="22" y="68" class="sans" font-size="19" font-weight="650" letter-spacing="-0.4" fill="#141413">umbra-stealth</text>
   <text x="22" y="93" class="sans" font-size="13" fill="#5c5a54">Turns off AMOLED panels at hardware</text>
   <text x="22" y="112" class="sans" font-size="13" fill="#5c5a54">level via Shizuku while apps stay awake.</text>
-  <text x="22" y="135" class="mono" font-size="11" fill="#9c998f">github.com/partofcosmos-site/umbra-stealth</text>
+  <text x="22" y="135" class="mono" font-size="11" fill="#9c998f">partofcosmos-site/umbra-stealth</text>
 </svg>
