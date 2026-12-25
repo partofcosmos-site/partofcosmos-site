@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 436 152" width="436" height="152" role="img" aria-label="shadowline-v4: Compares 5 m/px Lunar South Pole DEMs">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="435" height="151" rx="12" fill="#faf9f6" stroke="#d6d3c8" stroke-width="1"/>
+  <!-- Right visual bay -->
+  <rect x="308" y="14" width="114" height="124" rx="8" fill="#efede6" stroke="#e5e2d9" stroke-width="1"/>
+  <g transform="translate(365, 76)">
+    <!-- Crater horizon profile + low-angle sun ray -->
+        <polyline points="-40,22 -26,8 -14,16 -2,-4 12,14 26,-10 40,22" fill="none" stroke="#292826" stroke-width="1.5" stroke-linejoin="round"/>
+        <line x1="-40" y1="22" x2="40" y2="22" stroke="#d6d3c8" stroke-width="1"/>
+        <line x1="-38" y1="-20" x2="36" y2="-4" stroke="#ea580c" stroke-width="1.3" stroke-dasharray="4 3"/>
+        <circle cx="-34" cy="-19" r="5" fill="#ea580c"/>
+        <circle cx="26" cy="-10" r="2.5" fill="#292826"/>
+        <text x="0" y="47" text-anchor="middle" class="mono" font-size="9" fill="#5c5a54">5 m/px DEM</text>
+  </g>
+  <!-- Left copy -->
+  <circle cx="26" cy="30" r="3" fill="#ea580c"/>
+  <text x="37" y="34" class="mono" font-size="11" letter-spacing="0.8" fill="#5c5a54">NASA SPACE APPS · RAYCAST</text>
+  <text x="22" y="68" class="sans" font-size="19" font-weight="650" letter-spacing="-0.4" fill="#141413">shadowline-v4</text>
+  <text x="22" y="93" class="sans" font-size="13" fill="#5c5a54">Compares 5 m/px Lunar South Pole DEMs</text>
+  <text x="22" y="112" class="sans" font-size="13" fill="#5c5a54">for illumination and Earth line-of-sight.</text>
+  <text x="22" y="135" class="mono" font-size="11" fill="#9c998f">github.com/partofcosmos-site/shadowline-v4</text>
+</svg>

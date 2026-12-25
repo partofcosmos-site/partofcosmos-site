@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 436 152" width="436" height="152" role="img" aria-label="stylus-air-cap: 3.76 g nRF54L15 slip-on tailcap PCB.">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="435" height="151" rx="12" fill="#131820" stroke="#262d38" stroke-width="1"/>
+  <!-- Right visual bay -->
+  <rect x="308" y="14" width="114" height="124" rx="8" fill="#161c26" stroke="#1c222d" stroke-width="1"/>
+  <g transform="translate(365, 76)">
+    <!-- Stylus tailcap + BLE arcs -->
+        <rect x="-10" y="-36" width="20" height="58" rx="10" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+        <line x1="-10" y1="4" x2="10" y2="4" stroke="#566375" stroke-width="1"/>
+        <rect x="-5" y="-22" width="10" height="18" rx="2" fill="none" stroke="#566375" stroke-width="1"/>
+        <circle cx="0" cy="-13" r="2.2" fill="#ea580c"/>
+        <path d="M -22 -24 A 24 24 0 0 1 22 -24" fill="none" stroke="#ea580c" stroke-width="1.2" opacity="0.8"/>
+        <path d="M -30 -32 A 34 34 0 0 1 30 -32" fill="none" stroke="#566375" stroke-width="1" stroke-dasharray="2 3"/>
+        <line x1="-16" y1="34" x2="16" y2="34" stroke="#262d38" stroke-width="1"/>
+        <text x="0" y="47" text-anchor="middle" class="mono" font-size="9" fill="#8b949e">8x30 mm</text>
+  </g>
+  <!-- Left copy -->
+  <circle cx="26" cy="30" r="3" fill="#ea580c"/>
+  <text x="37" y="34" class="mono" font-size="11" letter-spacing="0.8" fill="#8b949e">HARDWARE · 4L KICAD PCB</text>
+  <text x="22" y="68" class="sans" font-size="19" font-weight="650" letter-spacing="-0.4" fill="#eef2f6">stylus-air-cap</text>
+  <text x="22" y="93" class="sans" font-size="13" fill="#8b949e">3.76 g nRF54L15 slip-on tailcap PCB.</text>
+  <text x="22" y="112" class="sans" font-size="13" fill="#8b949e">Adds Find My, Air Actions &amp; 75 dB buzzer.</text>
+  <text x="22" y="135" class="mono" font-size="11" fill="#4b5563">github.com/partofcosmos-site/stylus-air-cap</text>
+</svg>

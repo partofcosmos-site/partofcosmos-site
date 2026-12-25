@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 436 152" width="436" height="152" role="img" aria-label="savantix: Offline-first study log, attendance">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="435" height="151" rx="12" fill="#faf9f6" stroke="#d6d3c8" stroke-width="1"/>
+  <!-- Right visual bay -->
+  <rect x="308" y="14" width="114" height="124" rx="8" fill="#efede6" stroke="#e5e2d9" stroke-width="1"/>
+  <g transform="translate(365, 76)">
+    <!-- Minimal 5x4 study heatmap matrix -->
+        <rect x="-34" y="-26" width="11" height="11" rx="2" fill="#d6d3c8"/>
+        <rect x="-19" y="-26" width="11" height="11" rx="2" fill="#8a867c"/>
+        <rect x="-4" y="-26" width="11" height="11" rx="2" fill="#d6d3c8"/>
+        <rect x="11" y="-26" width="11" height="11" rx="2" fill="#292826" opacity="0.7"/>
+        <rect x="26" y="-26" width="11" height="11" rx="2" fill="#d6d3c8"/>
+        <rect x="-34" y="-11" width="11" height="11" rx="2" fill="#8a867c"/>
+        <rect x="-19" y="-11" width="11" height="11" rx="2" fill="#292826" opacity="0.8"/>
+        <rect x="-4" y="-11" width="11" height="11" rx="2" fill="#ea580c"/>
+        <rect x="11" y="-11" width="11" height="11" rx="2" fill="#8a867c"/>
+        <rect x="26" y="-11" width="11" height="11" rx="2" fill="#292826" opacity="0.6"/>
+        <rect x="-34" y="4" width="11" height="11" rx="2" fill="#d6d3c8"/>
+        <rect x="-19" y="4" width="11" height="11" rx="2" fill="#8a867c"/>
+        <rect x="-4" y="4" width="11" height="11" rx="2" fill="#292826" opacity="0.7"/>
+        <rect x="11" y="4" width="11" height="11" rx="2" fill="#ea580c" opacity="0.85"/>
+        <rect x="26" y="4" width="11" height="11" rx="2" fill="#d6d3c8"/>
+        <text x="0" y="42" text-anchor="middle" class="mono" font-size="9" fill="#5c5a54">EDGE KV</text>
+  </g>
+  <!-- Left copy -->
+  <circle cx="26" cy="30" r="3" fill="#ea580c"/>
+  <text x="37" y="34" class="mono" font-size="11" letter-spacing="0.8" fill="#5c5a54">TYPESCRIPT · CLOUDFLARE</text>
+  <text x="22" y="68" class="sans" font-size="19" font-weight="650" letter-spacing="-0.4" fill="#141413">savantix</text>
+  <text x="22" y="93" class="sans" font-size="13" fill="#5c5a54">Offline-first study log, attendance</text>
+  <text x="22" y="112" class="sans" font-size="13" fill="#5c5a54">tracker, and focus timer with KV sync.</text>
+  <text x="22" y="135" class="mono" font-size="11" fill="#9c998f">github.com/partofcosmos-site/savantix</text>
+</svg>
