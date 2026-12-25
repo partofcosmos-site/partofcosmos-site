@@ -1,36 +1,29 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Debanjan Biswas ? Physics, Embedded Robotics, Android Systems, Local-First AI" width="100%" />
+  <img src="assets/header.svg" alt="Debanjan Biswas" width="100%" />
 </p>
 
-I'm a student from West Bengal, India who builds hardware, rootless Android utilities, and local-first AI tooling. Most of what I work on starts from something I actually need on my desk or phone, whether that's a low-overhead AMOLED stealth utility, a 6-axis BLE stylus tailcap, or a lunar illumination model that doesn't hide its math.
+Hi, I'm Debanjan, a student from West Bengal, India. I build Android utilities, small electronics projects, and physics simulations. Most of my repos exist because I needed a tool on my phone or desk and got tired of bloated apps.
 
-Right now I'm focused on experimental physics, embedded robotics (IIT Kharagpur KRITI / RISE Summer 2026), and keeping my software fast enough to run locally without cloud bloat.
+Right now I'm spending most of my time on physics, embedded robotics (IIT Kharagpur KRITI / RISE Summer 2026), and small local-first tools.
 
-## Selected Work
+## Projects
 
-### Android & Hardware Systems
-| Project | Stack | What It Does |
-| :--- | :--- | :--- |
-| [inkglass](https://github.com/partofcosmos-site/inkglass) | Kotlin | Native liquid-glass screen ink overlay for Android 14?17 |
-| [umbra-stealth](https://github.com/partofcosmos-site/umbra-stealth) | Kotlin | Rootless AMOLED hardware panel-off and Stealth Mode utility |
-| [lookout-android](https://github.com/partofcosmos-site/lookout-android) | Kotlin | Native FOSS Android client for Hack Club Lookout, Lapse, and Hackatime |
-| [stylus-air-cap](https://github.com/partofcosmos-site/stylus-air-cap) | Kotlin / C++ | Universal BLE tracker (Apple Find My + Google Find Hub) and 6-axis Air Actions tailcap |
+### Android & Hardware
+- [inkglass](https://github.com/partofcosmos-site/inkglass) - Native Kotlin screen drawing overlay for Android 12-17 with S Pen support and zero idle CPU.
+- [umbra-stealth](https://github.com/partofcosmos-site/umbra-stealth) - Rootless AMOLED hardware panel-off tool using Shizuku so background apps stay awake.
+- [lookout-android](https://github.com/partofcosmos-site/lookout-android) - Open-source Android client for Hack Club Lookout, Lapse, and Hackatime.
+- [dualplane-kdp-public](https://github.com/partofcosmos-site/dualplane-kdp-public) - Android companion app and home-screen widgets for checking Amazon KDP royalties.
+- [stylus-air-cap](https://github.com/partofcosmos-site/stylus-air-cap) - 3.76 g slip-on BLE tracker and 6-axis Air Actions tailcap for passive EMR styli.
+- [Starbie](https://github.com/partofcosmos-site/Starbie) - Tilt-controlled desk pet on a XIAO ESP32-C3 and 0.96 inch OLED.
 
-### Physics, Robotics & Simulation
-| Project | Stack | What It Does |
-| :--- | :--- | :--- |
-| [shadowline-v4](https://github.com/partofcosmos-site/shadowline-v4) | HTML / JS | Model-aware Lunar South Pole illumination and decision-sensitivity navigator |
-| [the-chaotic-race](https://github.com/partofcosmos-site/the-chaotic-race) | OpenSCAD | Precision 3D-printable kinetic marble track and physics benchmark |
-| [Starbie](https://github.com/partofcosmos-site/Starbie) | C++ | Interactive star-shaped desktop hardware companion |
-| [neuromotor-kinematics](https://github.com/partofcosmos-site/neuromotor-kinematics) | HTML / JS | Biomechanical digit-tracking and kinematic tremor analysis |
+### Physics, Simulation & Web
+- [shadowline-v4](https://github.com/partofcosmos-site/shadowline-v4) - Lunar South Pole horizon and illumination sensitivity browser prototype.
+- [lunarsite-compass](https://github.com/partofcosmos-site/lunarsite-compass) - Lunar South Pole landing window calculator using JPL Horizons and LOLA DEM data.
+- [neuromotor-kinematics](https://github.com/partofcosmos-site/neuromotor-kinematics) - S Pen stylus logger and Python classifier for hand tremor and motor fatigue.
+- [savantix](https://github.com/partofcosmos-site/savantix) - Offline-first study log, attendance calculator, and focus timer.
+- [cosmos-rambler](https://github.com/partofcosmos-site/cosmos-rambler) - Browser speech dictation SDK using WebCodecs Ogg/Opus and a lightweight relay.
+- [the-chaotic-race](https://github.com/partofcosmos-site/the-chaotic-race) - 3D-printable marble race track built in CAD for Hack Club Half Life.
 
-### Local-First AI & Voice
-| Project | Stack | What It Does |
-| :--- | :--- | :--- |
-| [savantix](https://github.com/partofcosmos-site/savantix) | TypeScript | Cross-platform multi-agent reasoning runtime |
-| [cosmos-rambler](https://github.com/partofcosmos-site/cosmos-rambler) | JavaScript | Web voice protocol, WebCodecs Ogg/Opus SDK, and WebGL2 floating MCP widget |
-
-## Focus & Background
-- **Core Stack:** Kotlin, Python, TypeScript, C/C++, OpenSCAD
-- **Research & Hardware:** IIT Kharagpur KRITI (i-KITES / RISE) Summer 2026 robotics intern, NYAS Junior Academy hybrid EEG-EMG prosthetic arm, GAAC 2026 International Team Rank 48, Hack Club hardware grants
-- **Portfolio:** [debanjanbiswas.pages.dev](https://debanjanbiswas.pages.dev)
+## Stack & Links
+- Mostly Kotlin, Python, TypeScript, C/C++, and OpenSCAD.
+- Site: [debanjanbiswas.pages.dev](https://debanjanbiswas.pages.dev)
