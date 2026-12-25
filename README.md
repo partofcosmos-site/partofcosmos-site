@@ -26,8 +26,16 @@ Student from West Bengal, India building rootless Android tools, small KiCad boa
   <a href="https://github.com/partofcosmos-site/terrascout-grounded"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/partofcosmos-site/partofcosmos-site/main/assets/card-terrascout-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/partofcosmos-site/partofcosmos-site/main/assets/card-terrascout-light.svg"><img alt="terrascout-grounded: ESP32-S3 micro-rover PCB and OpenSCAD chassis" src="https://raw.githubusercontent.com/partofcosmos-site/partofcosmos-site/main/assets/card-terrascout-light.svg" width="48.5%"></picture></a>&nbsp;<a href="https://github.com/partofcosmos-site/savantix"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/partofcosmos-site/partofcosmos-site/main/assets/card-savantix-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/partofcosmos-site/partofcosmos-site/main/assets/card-savantix-light.svg"><img alt="savantix: offline-first study tracker and focus timer on Cloudflare Pages" src="https://raw.githubusercontent.com/partofcosmos-site/partofcosmos-site/main/assets/card-savantix-light.svg" width="48.5%"></picture></a>
 </p>
 
+<a href="https://github.com/partofcosmos-site?tab=repositories">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/partofcosmos-site/partofcosmos-site/main/assets/activity-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/partofcosmos-site/partofcosmos-site/main/assets/activity-light.svg">
+  <img alt="Latest releases and recently pushed repositories" src="https://raw.githubusercontent.com/partofcosmos-site/partofcosmos-site/main/assets/activity-light.svg" width="100%">
+</picture>
+</a>
+
 <details>
-<summary><samp>More builds (hardware, Android, speech, physics)</samp></summary>
+<summary><samp>More builds (12 repos: hardware, Android, speech, physics)</samp></summary>
 <br>
 
 - **[lookout-android](https://github.com/partofcosmos-site/lookout-android)** · Unofficial open-source Android client for Hack Club Lookout, Lapse, and Hackatime.
@@ -44,35 +52,5 @@ Student from West Bengal, India building rootless Android tools, small KiCad boa
 - **[the-chaotic-race](https://github.com/partofcosmos-site/the-chaotic-race)** · 3D-printable marble race track built in CAD for Hack Club Half Life.
 
 </details>
-
-<br>
-
-<table>
-<tr>
-<td valign="top" width="50%">
-
-#### Latest releases
-<!-- releases_starts -->
-- [inkglass `v12.0.0`](https://github.com/partofcosmos-site/inkglass/releases/tag/v12.0.0) `2026-12-20`
-- [yuma-omni `v1.5.4`](https://github.com/partofcosmos-site/yuma-omni/releases/tag/v1.5.4) `2026-12-19`
-- [lookout-android `v4.4.0`](https://github.com/partofcosmos-site/lookout-android/releases/tag/v4.4.0) `2026-12-16`
-- [shadowline-v4 `v4.0.0`](https://github.com/partofcosmos-site/shadowline-v4/releases/tag/v4.0.0) `2026-11-15`
-<!-- releases_ends -->
-
-</td>
-<td valign="top" width="50%">
-
-#### Recently pushed
-<!-- recent_repos_starts -->
-- [yuma-omni](https://github.com/partofcosmos-site/yuma-omni) `2026-12-25`
-- [terrascout-grounded](https://github.com/partofcosmos-site/terrascout-grounded) `2026-12-25`
-- [study-vault](https://github.com/partofcosmos-site/study-vault) `2026-12-25`
-- [shadowline-v4](https://github.com/partofcosmos-site/shadowline-v4) `2026-12-25`
-- [savantix](https://github.com/partofcosmos-site/savantix) `2026-12-25`
-<!-- recent_repos_ends -->
-
-</td>
-</tr>
-</table>
 
 <p align="right"><sub>Self-hosted SVGs · Auto-updated daily via <a href="https://github.com/partofcosmos-site/partofcosmos-site/blob/main/.github/workflows/update-profile.yml">GitHub Actions</a> · Zero external stat APIs</sub></p>
