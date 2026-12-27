@@ -20,16 +20,16 @@
   <text x="30" y="158" fill="#141413" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">umbra-stealth</text>
   <text x="278" y="158" fill="#ea580c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" text-anchor="end">v8.2.0</text>
   <text x="426" y="158" fill="#787670" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" text-anchor="end">2026-12-02</text>
-  <text x="472" y="74" fill="#141413" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">dualplane-kdp-public</text>
+  <text x="472" y="74" fill="#141413" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">dualplane-powertile</text>
   <text x="720" y="74" fill="#5c5b57" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" text-anchor="end">Kotlin</text>
-  <text x="868" y="74" fill="#787670" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" text-anchor="end">2026-12-26</text>
-  <text x="472" y="102" fill="#141413" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">debanjanbiswas</text>
-  <text x="720" y="102" fill="#5c5b57" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" text-anchor="end">JavaScript</text>
-  <text x="868" y="102" fill="#787670" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" text-anchor="end">2026-12-25</text>
+  <text x="868" y="74" fill="#787670" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" text-anchor="end">2026-12-27</text>
+  <text x="472" y="102" fill="#141413" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">dualplane-kdp-public</text>
+  <text x="720" y="102" fill="#5c5b57" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" text-anchor="end">Kotlin</text>
+  <text x="868" y="102" fill="#787670" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" text-anchor="end">2026-12-26</text>
   <text x="472" y="130" fill="#141413" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">shadowline-v4</text>
   <text x="720" y="130" fill="#5c5b57" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" text-anchor="end">HTML</text>
-  <text x="868" y="130" fill="#787670" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" text-anchor="end">2026-12-25</text>
-  <text x="472" y="158" fill="#141413" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">savantix</text>
-  <text x="720" y="158" fill="#5c5b57" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" text-anchor="end">TypeScript</text>
-  <text x="868" y="158" fill="#787670" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" text-anchor="end">2026-12-25</text>
+  <text x="868" y="130" fill="#787670" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" text-anchor="end">2026-12-26</text>
+  <text x="472" y="158" fill="#141413" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">debanjanbiswas</text>
+  <text x="720" y="158" fill="#5c5b57" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" text-anchor="end">JavaScript</text>
+  <text x="868" y="158" fill="#787670" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" text-anchor="end">2026-12-26</text>
 </svg>
